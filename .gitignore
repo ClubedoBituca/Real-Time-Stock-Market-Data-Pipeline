@@ -1,0 +1,27 @@
+# Python virtual environments
+.venv/
+.venv312/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# dbt artifacts
+target/
+dbt_packages/
+logs/
+*.log
+
+# Airflow logs
+airflow/logs/
+airflow/*.db
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Environment variables
+.env
+.env.*
